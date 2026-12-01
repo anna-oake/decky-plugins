@@ -233,9 +233,9 @@
     };
     "tunneldeck" = buildDeckyPlugin {
       name = "TunnelDeck";
-      version = "1.0.4";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/2698b31e53109b992e16f2e888a371a028a2c2719745261d4379d18bed9ac5c8.zip";
-      download_hash = "1j65kbnqplbr8cfjcicpf71a4a50f6iqis7j2qp9k6qhacgb7616";
+      version = "1.0.6";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/9e1794477fe3a21ec7a42a47ed4145306c029f29ee1ec4ca317fd8a31ca24964.zip";
+      download_hash = "0r29l8fa7n3z675c87pf56gh4v1h8m0ysiralk3ix8p3gx3r85wy";
       meta = with lib;
       {
         description = "Enables VPN support within Gaming Mode and activates OpenVPN support for Network Manager.";
@@ -565,9 +565,9 @@
     };
     "playtime" = buildDeckyPlugin {
       name = "PlayTime";
-      version = "3.2.5";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/10fc3beea48991c77cb02867e919b618d4cd6d5e9c6a6d0ccd5266c13214039f.zip";
-      download_hash = "17q32hrc2rjjrl66sslwbrnwvm0qnqcyjrr8n1ycg4c9lkp3pz0h";
+      version = "3.3.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/724def939c103b37bf66955fe77926e8c2d4810bdeeb6f983d8c8b56296cc749.zip";
+      download_hash = "0jf7dhlmd2wc7nc6zsyy1f0x9hp84rwyfpwmcszkffqhkj9yykbj";
       meta = with lib;
       {
         description = "Track time you spend gaming — whether it's Steam titles or non-Steam games. Daily, weekly, and all-time stats.";
@@ -740,9 +740,9 @@
     };
     "magicpods" = buildDeckyPlugin {
       name = "MagicPods";
-      version = "2.0.21";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/abe2eef5788cb3ff6e73fcb9783e30a54b127e28c761a9bf99e64ab5fc4be9ab.zip";
-      download_hash = "1az99gybajp6k6zsjqf751z14jx560z7ifgwfdpgzcwcg3syxqmb";
+      version = "2.0.24";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d95281ba5502cc8e5833ae8b4850aaf0d7d62a019e52852d706b6b1547981302.zip";
+      download_hash = "00hkk13iasvbf0nqally04mddmzhm984i2xf6dc8xk02anx82lnr";
       meta = with lib;
       {
         description = "Monitor the battery level of your AirPods, Beats and Galaxy Buds. Easily switch between noise cancellation modes and enjoy the magic.";
@@ -1026,9 +1026,9 @@
     };
     "game_sync" = buildDeckyPlugin {
       name = "Game Sync";
-      version = "1.0.4";
-      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/65e021ebb37d2ebfbfbe3dbc8af95aef9556cf484730362c6b26c4ecc3e62ccd.zip";
-      download_hash = "1k9cwv1yri16dcn3cc27937md5ggbbwqmg1xpszvybkxngmj3q35";
+      version = "1.1.4";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/d0eba28f4b09780fff31ecd23bf260c2efd3dd8f58606f8658410e84e0f0dfd7.zip";
+      download_hash = "1myzy3h883j1b236yq2qizfx7vy2c3r3plpc67zhyy099f7s5syh";
       meta = with lib;
       {
         description = "A fork of Decky Cloud Save that manages cloud saves and mods for games";
@@ -1562,6 +1562,40 @@
       {
         description = "Marks Ukrainian and hostile game developers directly in the Steam Deck UI.";
         decky_tags = [ "library" "steam" "ukraine" ];
+        platforms = platforms.all;
+      };
+    };
+    "ssh_switch" = buildDeckyPlugin {
+      name = "SSH Switch";
+      version = "0.2.3";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/1f0a62bf005c51ac57bf85cc638e9a0cc0c5fadfe590fe27a3abeed275d0ec01.zip";
+      download_hash = "00gcs1sx5vmblckzx475vzxcbh0cka767k45pxbsqlaw02zn42hz";
+      meta = with lib;
+      {
+        description = "Turn SSH on or off, choose whether it starts at boot, and set your Steam Deck account password.";
+        decky_tags = [ "root" "ssh" "utility" ];
+        platforms = platforms.all;
+      };
+    };
+    "pixel_buddy" = buildDeckyPlugin {
+      name = "Pixel Buddy";
+      version = "1.0.2";
+      url = "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/versions/6c4783ad7696a6db9f39062ffa9f96e12df2f901b683bf381415e8204fa1650b.zip";
+      download_hash = "02v5l57j1s0m2hwbz0xn07wz4bg1jsgzlbq676gxp9lnfsnq6ivc";
+      meta = with lib;
+      {
+        description = "Monitor battery and control ANC for your Google Pixel Buds Pro on Steam Deck.";
+        decky_tags = [
+          "anc"
+          "battery"
+          "bluetooth"
+          "buds"
+          "control"
+          "google"
+          "headphones"
+          "monitor"
+          "pixel"
+        ];
         platforms = platforms.all;
       };
     };
